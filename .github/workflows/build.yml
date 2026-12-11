@@ -20,14 +20,14 @@ jobs:
       - name: Build debug APK
         run: gradle :app:assembleDebug --no-daemon
       - name: Rename APK
-        run: cp app/build/outputs/apk/debug/app-debug.apk HargaPaket.apk
+        run: cp app/build/outputs/apk/debug/app-debug.apk HPP.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: HargaPaket-apk
-          path: HargaPaket.apk
+          name: HPP-apk
+          path: HPP.apk
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0.${{ github.run_number }}
-          name: Harga Paket v1.0.${{ github.run_number }}
-          files: HargaPaket.apk
+          tag_name: v1.1.${{ github.run_number }}
+          name: HPP v1.1.${{ github.run_number }}
+          files: HPP.apk
