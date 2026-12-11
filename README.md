@@ -1,4 +1,4 @@
-# HPP - Hitung Paket Pasti (Karomah Tour)
+# HPP - Hitung Paket Pasti
 
 Aplikasi Android pribadi untuk menghitung harga paket umroh (format penetapan harga paket).
 Setiap push ke `main`, GitHub Actions membuat file `HPP.apk` di bagian Releases.

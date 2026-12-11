@@ -1,4 +1,4 @@
-package id.karomah.hargapaket;
+package id.hpp.kalkulator;
 
 import android.app.Activity;
 import android.content.ClipData;
